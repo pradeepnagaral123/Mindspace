@@ -1,5 +1,7 @@
-node_modules/
+﻿node_modules/
 .env
+.env.example
 server/.env
+server/.env.example
 *.pdf
 Mindspace_Project_Overview.pdf
